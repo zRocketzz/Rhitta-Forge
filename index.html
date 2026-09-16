@@ -3,9 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Primeiro teste Js</title>
 </head>
 <body>
-    <h1>Só pra subir o git</h1>
+    <script>
+        const atividades = [
+            {nome: "Chris", exercicio: "Tocar Violão", dia: "2026-09-15", feito: true},
+            {nome: "Ruan", exercicio: "Estudar Inglês", dia: "2026-09-16", feito: false},
+            {nome: "Chris", exercicio: "Estudar programação", dia: "2026-09-16", feito: true},
+        ]
+        const atividadesDeHoje = atividades.filter(function (atividade) {
+            return atividade.dia === "2026-09-16";
+        });
+        console.log("Atividades de hoje:", atividadesDeHoje.length);
+        console.log("Total de atividades:", atividades.length);    // 3 atividades.
+        console.log(atividades[0].exercicio); // Tocar violão.
+
+
+        </script>
 </body>
 </html>
