@@ -9,8 +9,7 @@
         <h1 id="projeto">Rhitta Forge</h1>
         <h2 id="titulo1">Parâmetros</h2>
         <p id="resultado"></p>
-
-
+        <ul id="listaAtividades"></ul>
 
 
 
@@ -27,8 +26,17 @@
         console.log("Total de atividades:", atividades.length);    // 3 atividades.
         console.log(atividades[0].exercicio); // Tocar violão.
         
-        
-        const contador = document.getElementById("resultado");
+
+        const lista = document.getElementById("listaAtividades");
+
+        for (let i = 0; i < atividades.length; i++ ) {
+
+            const item = document.createElement("li");    //1. fabrica
+            item.textContent = atividades[i].exercicio;    // 2. escreve
+            lista.appendChild(item);                // 3. pendura
+        }
+            
+            const contador = document.getElementById("resultado");
         contador.textContent = "Total de atividades: " + atividades.length;
         </script>
 
