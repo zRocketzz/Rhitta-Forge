@@ -1,12 +1,20 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Primeiro teste Js</title>
-</head>
-<body>
-    <script>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rhitta Forge</title>
+    </head>
+    <body>
+        <h1 id="projeto">Rhitta Forge</h1>
+        <h2 id="titulo1">Parâmetros</h2>
+        <p id="resultado"></p>
+
+
+
+
+
+        <script>    // Vai por último
         const atividades = [
             {nome: "Chris", exercicio: "Tocar Violão", dia: "2026-09-15", feito: true},
             {nome: "Ruan", exercicio: "Estudar Inglês", dia: "2026-09-16", feito: false},
@@ -18,9 +26,11 @@
         console.log("Atividades de hoje:", atividadesDeHoje.length);
         console.log("Total de atividades:", atividades.length);    // 3 atividades.
         console.log(atividades[0].exercicio); // Tocar violão.
-        console.log(new Date("2026-09-16T22:30:00").toISOString());
-
-
+        
+        
+        const contador = document.getElementById("resultado");
+        contador.textContent = "Total de atividades: " + atividades.length;
         </script>
+
 </body>
 </html>
